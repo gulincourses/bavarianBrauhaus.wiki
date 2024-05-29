@@ -8,6 +8,8 @@ Site
 - Subject Matter
 - Desired Outcome
 - Voice and Tone
+- Voice and Tone - edited by Sneha
+
 
 ## CONTENT AUDIT
 
