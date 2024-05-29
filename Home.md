@@ -1,3 +1,5 @@
+[markdown cheat sheets](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
 ## NEEDS ANALYSIS 
 
 Discuss the site that you chose. Why did you choose this site? What is the site doing wrong that you felt you could improve on? Elaborate on the following points:
